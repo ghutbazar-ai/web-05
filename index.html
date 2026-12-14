@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="URBAN LUXE — considered streetwear for the city. Discover new drops, everyday essentials and limited edition pieces.">
+  <title>URBAN LUXE — Streetwear, Considered</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement"><span>Complimentary shipping on orders over ৳8,000</span><span class="announce-right">A little more luxe, a lot more you. <a href="#latest">Shop the drop ↗</a></span></div>
+  <header class="site-header">
+    <button class="icon-button menu-toggle" aria-label="Open menu" id="menuToggle"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav"><a href="#shop">Shop</a><a href="#latest">New arrivals</a><a href="#lookbook">Lookbook</a><a href="#about">Our story</a></nav>
+    <a class="wordmark" href="#top" aria-label="Urban Luxe home">URBAN<span> LUXE</span><i>®</i></a>
+    <div class="header-actions">
+      <button class="text-action language-toggle" id="languageToggle">বাংলা</button>
+      <button class="icon-button search-toggle" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="icon-button wishlist-open" id="wishlistOpen" aria-label="Wishlist">♡<b id="wishCount">0</b></button>
+      <button class="bag-button" id="bagOpen" aria-label="Open shopping bag">BAG <span id="bagCount">(0)</span></button>
+    </div>
+  </header>
+  <div class="search-bar" id="searchBar"><label for="searchInput">Find your next favourite</label><input id="searchInput" type="search" placeholder="Search pieces, moods, collections…"><button id="searchClose" aria-label="Close search">×</button></div>
+
+  <main id="top">
+    <section class="hero">
+      <img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=2200&q=88" alt="Streetwear model in a city setting" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-copy"><p class="eyebrow light">THE CITY IS YOURS · EST. 2024</p><h1>Wear your<br><em>own</em> direction.</h1><p class="hero-description">For the ones who move different.<br>Streetwear, made to live in.</p><a class="button button-light" href="#latest">Explore the collection <span>↗</span></a></div>
+      <div class="hero-bottom"><span>01 / 03</span><span>DHaka · Everywhere</span><span>Scroll to discover ↓</span></div>
+      <div class="hero-index"><span>01</span><i></i><span>03</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Brand statement"><div class="ticker-track"><span>BUILT FOR THE IN-BETWEEN</span><b>✳</b><span>MADE TO MOVE</span><b>✳</b><span>BUILT FOR THE IN-BETWEEN</span><b>✳</b><span>MADE TO MOVE</span><b>✳</b></div></section>
+
+    <section class="section latest" id="latest">
+      <div class="section-head"><div><p class="eyebrow">JUST LANDED · 01—06</p><h2>Latest <em>drops</em></h2></div><a href="#shop" class="under-link">View all pieces <span>↗</span></a></div>
+      <div class="product-grid" id="latestGrid"></div>
+    </section>
+
+    <section class="shop-categories" id="shop"><div class="category-intro"><p class="eyebrow">A WARDROBE IN MOTION</p><h2>Find your<br><em>uniform.</em></h2><p>Good clothes make good days.<br>Start wherever you are.</p><a class="under-link" href="#allProducts">Shop everything ↗</a></div>
+      <a href="#allProducts" class="category-tile cat-one" data-filter="T-Shirts"><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=82" alt="Minimal streetwear t-shirt"><span>01 / THE EVERYDAY</span><b>Tees <i>↗</i></b></a>
+      <a href="#allProducts" class="category-tile cat-two" data-filter="Hoodies"><img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=82" alt="Relaxed streetwear hoodie"><span>02 / OFF-DUTY</span><b>Layers <i>↗</i></b></a>
+      <a href="#allProducts" class="category-tile cat-three" data-filter="Bottoms"><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=900&q=82" alt="Everyday denim trousers"><span>03 / ON THE MOVE</span><b>Bottoms <i>↗</i></b></a>
+      <a href="#allProducts" class="category-tile cat-four" data-filter="Accessories"><img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=82" alt="Classic streetwear cap"><span>04 / THE FINISHING TOUCH</span><b>Accessories <i>↗</i></b></a>
+    </section>
+
+    <section class="section all-products" id="allProducts"><div class="section-head"><div><p class="eyebrow">THE FULL LINEUP</p><h2>Shop <em>streetwear</em></h2></div><p class="muted">Considered pieces. No dress code.</p></div>
+      <div class="toolbar"><div class="filters" id="filters"><button class="filter active" data-category="All">All pieces</button><button class="filter" data-category="T-Shirts">T-shirts</button><button class="filter" data-category="Hoodies">Hoodies</button><button class="filter" data-category="Bottoms">Bottoms</button><button class="filter" data-category="Outerwear">Outerwear</button><button class="filter" data-category="Accessories">Accessories</button></div><div class="sort-wrap"><span id="resultCount">24 pieces</span><select id="sortSelect" aria-label="Sort products"><option value="featured">Sort: Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name: A to Z</option></select></div></div>
+      <div class="product-grid catalog-grid" id="catalogGrid"></div><button class="button button-dark load-more" id="loadMore">Show more pieces <span>↓</span></button>
+    </section>
+
+    <section class="feature-band trending" id="trending"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=2000&q=86" alt="Modern street style in the city"><div class="feature-overlay"></div><div class="feature-copy"><p class="eyebrow light">THE CITY'S CURRENT FAVOURITES</p><h2>Moving<br>different.</h2><p>Pieces with a point of view.<br>Made for wherever the day takes you.</p><a class="button button-light" href="#allProducts">Shop trending <span>↗</span></a></div><span class="band-caption">TRENDING NOW · VOL. 06</span></section>
+
+    <section class="section oversized"><div class="oversized-image"><img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1100&q=86" alt="Relaxed oversized streetwear silhouette"><span class="image-stamp">THE<br>GOOD FIT<br>IS NO FIT.</span></div><div class="oversized-copy"><p class="eyebrow">ROOM TO BE YOU · THE OVERSIZED EDIT</p><h2>More room.<br><em>More you.</em></h2><p class="body-copy">The pieces you'll reach for before you even think about it. Relaxed proportions, heavyweight cotton, zero effort required.</p><div class="mini-products" id="oversizedGrid"></div><a href="#allProducts" class="under-link">Explore oversized <span>↗</span></a></div></section>
+
+    <section class="season-campaign"><div class="season-image"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=84" alt="Friends in fall streetwear outfits"></div><div class="season-copy"><p class="eyebrow">A NEW SEASON, YOUR WAY</p><h2>Layers worth<br><em>staying out for.</em></h2><p>Cooler nights. Better plans. Meet the layers that make leaving the house feel like a good idea.</p><a class="button button-dark" href="#allProducts">Meet the new season <span>↗</span></a><span class="season-note">AUTUMN / WINTER 2025 — CITY UNIFORM No. 01</span></div></section>
+
+    <section class="section bestsellers"><div class="section-head"><div><p class="eyebrow">THE ONES YOU KEEP COMING BACK TO</p><h2>Best <em>sellers</em></h2></div><a href="#allProducts" class="under-link">All best sellers ↗</a></div><div class="product-grid" id="bestGrid"></div></section>
+
+    <section class="lookbook" id="lookbook"><div class="lookbook-heading"><p class="eyebrow light">REAL PEOPLE · REAL CITY</p><h2>Street, <em>unstyled.</em></h2><p>Somewhere between getting there and being there.</p><a href="#newsletter" class="under-link light-link">#urbanluxepeople ↗</a></div><div class="lookbook-grid">
+      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=82" alt="Street style look in the city" loading="lazy"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=701&q=82" alt="Casual streetwear look" loading="lazy"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=702&q=82" alt="Urban style portrait" loading="lazy"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=703&q=82" alt="Off-duty everyday outfit" loading="lazy"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=704&q=82" alt="Relaxed city style" loading="lazy"></div><span class="lookbook-caption">CAPTURED ON THE WAY</span></section>
+
+    <section class="section limited"><div class="limited-top"><p class="eyebrow">ONE TIME. ONE RUN. THAT'S IT.</p><span class="drop-status"><i></i> DROP 09 · LIVE NOW</span></div><div class="limited-content"><div class="limited-copy"><h2>Not here<br><em>for long.</em></h2><p>Small run, big energy. Our limited pieces don't come back around.</p><div class="countdown" id="countdown"><div><b>08</b><span>DAYS</span></div><i>:</i><div><b>14</b><span>HRS</span></div><i>:</i><div><b>32</b><span>MIN</span></div><i>:</i><div><b>09</b><span>SEC</span></div></div><a href="#allProducts" class="button button-dark">Shop limited drop <span>↗</span></a></div><div class="limited-photo"><img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=1000&q=84" alt="Limited edition streetwear jacket" loading="lazy"><span>EDITION 09 / 100</span></div></div></section>
+
+    <section class="reviews"><div class="review-head"><p class="eyebrow">GOOD WORDS TRAVEL</p><h2>Worn on repeat.<br><em>Said with love.</em></h2><div class="review-rating">★★★★★ <span>4.9 / 5 · from 1,240+ reviews</span></div></div><div class="review-cards"><article class="review-card"><div class="stars">★★★★★</div><blockquote>“Finally, an oversized tee that actually feels premium. Bought one, came back for three.”</blockquote><div class="reviewer"><span class="avatar">SA</span><span><b>Sadia A.</b><small>Verified customer · Dhaka</small></span><span class="verified">✓</span></div></article><article class="review-card"><div class="stars">★★★★★</div><blockquote>“The hoodie is basically a second skin now. The weight, the fit, everything is just right.”</blockquote><div class="reviewer"><span class="avatar avatar-two">RI</span><span><b>Rafi I.</b><small>Verified customer · Chattogram</small></span><span class="verified">✓</span></div></article><article class="review-card"><div class="stars">★★★★★</div><blockquote>“Genuinely my favourite local brand. Great clothes, thoughtful details, fast delivery.”</blockquote><div class="reviewer"><span class="avatar avatar-three">TN</span><span><b>Tanjim N.</b><small>Verified customer · Dhaka</small></span><span class="verified">✓</span></div></article></div></section>
+
+    <section class="newsletter" id="newsletter"><div><p class="eyebrow">GOOD THINGS IN YOUR INBOX</p><h2>Get in before<br><em>everyone else.</em></h2><p>New drops, first looks, and 10% off your first order. No noise.</p></div><form id="newsletterForm"><label for="emailInput">Your email address</label><div class="email-field"><input type="email" id="emailInput" placeholder="you@example.com" required><button aria-label="Subscribe">↗</button></div><small>By subscribing, you agree to our Privacy Policy.</small><p class="form-success" id="formSuccess" aria-live="polite"></p></form></section>
+  </main>
+
+  <footer class="site-footer" id="about"><div class="footer-top"><div class="footer-brand"><a class="wordmark footer-mark" href="#top">URBAN<span> LUXE</span><i>®</i></a><p>Good clothes. Good energy.<br>Go your own way.</p><div class="socials"><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="TikTok">tk</a><a href="#" aria-label="Pinterest">p</a></div></div><div class="footer-col"><p>THE GOOD STUFF</p><a href="#latest">New arrivals</a><a href="#shop">Shop all</a><a href="#allProducts">Best sellers</a><a href="#allProducts">Gift cards</a></div><div class="footer-col"><p>HERE TO HELP</p><a href="#about">Shipping & delivery</a><a href="#about">Returns & exchanges</a><a href="#about">Size guide</a><a href="#about">Contact us</a></div><div class="footer-col"><p>THE DETAILS</p><a href="#about">Our story</a><a href="#lookbook">Journal</a><a href="#about">Privacy policy</a><a href="#about">Terms of service</a></div><div class="footer-contact"><p>DROP US A LINE</p><a href="mailto:hello@urbanluxe.studio">hello@urbanluxe.studio ↗</a><span>Dhaka, Bangladesh</span></div></div><div class="footer-bottom"><span>© 2025 URBAN LUXE STUDIO. MADE WITH INTENTION.</span><span>BDT ৳ &nbsp; · &nbsp; BANGLADESH <span class="flag">▰</span></span><a href="#top">BACK TO TOP ↑</a></div><div class="footer-watermark">URBAN LUXE</div></footer>
+
+  <div class="overlay" id="overlay"></div><aside class="drawer" id="drawer" aria-label="Shopping bag"><div class="drawer-head"><div><p class="eyebrow">YOUR SELECTION</p><h3 id="drawerTitle">The bag <span id="drawerCount">(0)</span></h3></div><button class="close-drawer" id="drawerClose" aria-label="Close">×</button></div><div class="drawer-items" id="drawerItems"></div><div class="drawer-bottom" id="drawerBottom"><p><span>Subtotal</span><b id="subtotal">৳0</b></p><small>Shipping calculated at checkout.</small><button class="button button-dark checkout-button">Continue to checkout <span>↗</span></button></div></aside>
+  <div class="quick-modal" id="quickModal" role="dialog" aria-modal="true" aria-label="Quick view"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="quickContent"></div></div>
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
